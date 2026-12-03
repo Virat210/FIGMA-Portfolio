@@ -2,6 +2,9 @@
 
 A modern, responsive personal portfolio website designed to showcase my profile, technical skills, projects, recommendations, and contact information. The website is built using **HTML, CSS, and JavaScript**, with a design inspired by a Figma UI concept.
 
+## Live Link
+https://portfolio-chi-sepia-x45src60e4.vercel.app/
+
 ## 🚀 Overview
 
 This portfolio serves as a personal space to present my development journey, highlight my projects, and provide an easy way for recruiters and collaborators to connect with me.
